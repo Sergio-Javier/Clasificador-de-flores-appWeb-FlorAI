@@ -458,7 +458,9 @@ export const useFlowerValidator = () => {
         : ('Diente de Leon' as const);
 
     const knnConfidence = (weightedVotes[knnLabel] / totalWeight) * 100;
-    const agrees = knnLabel === cnnLabel;
+
+    const KNN_MIN_CONFIDENCE_TO_DISAGREE = 65; //se agrega grado de confianza mas bajo del knn con el modelo
+    const agrees = knnLabel === cnnLabel || knnConfidence < KNN_MIN_CONFIDENCE_TO_DISAGREE;
 
     return { label: knnLabel, confidence: knnConfidence, agrees };
   };
