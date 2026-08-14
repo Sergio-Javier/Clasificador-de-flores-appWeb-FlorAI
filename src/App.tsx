@@ -369,7 +369,7 @@ function App() {
                     Integrantes del Equipo
                   </h4>
                   <div className="grid grid-cols-1 gap-1 text-xs text-slate-600">
-                    {['Sergio Pascuzzo', 'Lautaro Nuñez', "Nadia T. D'Angelo Batih", 'Martina].map(
+                    {['Sergio Pascuzzo', 'Lautaro Nuñez', "Nadia T. D'Angelo Batih", 'Martina'].map(
                       (name) => (
                         <div key={name} className="flex items-center gap-2">
                           <div className="w-1.5 h-1.5 bg-emerald-500 rounded-full" />
