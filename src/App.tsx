@@ -148,7 +148,7 @@ function App() {
                 <div className="flex items-center gap-1 bg-violet-50 border border-violet-200 rounded-full pl-2.5 pr-1 py-1">
                   <Layers className="h-3.5 w-3.5 text-violet-500 shrink-0" />
                   <span className="text-xs font-medium text-violet-700 mr-1">
-                    KNN: {knnSampleCount} muestras
+                    KNN: {knnSampleCount} Muestras
                   </span>
                   <button
                     onClick={clearKNNSamples}
@@ -356,7 +356,7 @@ function App() {
                       <span className="font-medium">Materia:</span> Modelizado de Sistemas de IA
                     </p>
                     <p>
-                      <span className="font-medium">Grupo:</span> 2
+                      <span className="font-medium">Grupo:</span> 1
                     </p>
                     <p>
                       <span className="font-medium">Proyecto:</span> Clasificación de flores con
@@ -369,7 +369,7 @@ function App() {
                     Integrantes del Equipo
                   </h4>
                   <div className="grid grid-cols-1 gap-1 text-xs text-slate-600">
-                    {['Sergio Pascuzzo', 'Lautaro Nuñez', "Nadia T. D'Angelo Batih", 'Martina'].map(
+                    {['Sergio Pascuzzo', 'Lautaro Nuñez', "Nadia T. D'Angelo Batih", 'Martina Fernandez', 'Nhauel Serra'].map(
                       (name) => (
                         <div key={name} className="flex items-center gap-2">
                           <div className="w-1.5 h-1.5 bg-emerald-500 rounded-full" />
