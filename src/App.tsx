@@ -356,7 +356,7 @@ function App() {
                       <span className="font-medium">Materia:</span> Técnicas de Procesamiento Digital de Imágenes 
                     </p>
                     <p>
-                      <span className="font-medium">Grupo:</span> 1
+                      <span className="font-medium">Grupo:</span> 5
                     </p>
                     <p>
                       <span className="font-medium">Proyecto:</span> Clasificación de flores (Margaritas y Dientes de León)
