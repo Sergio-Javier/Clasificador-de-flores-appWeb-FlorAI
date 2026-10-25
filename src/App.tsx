@@ -353,14 +353,13 @@ function App() {
                   </h4>
                   <div className="space-y-1 text-xs text-slate-600">
                     <p>
-                      <span className="font-medium">Materia:</span> Modelizado de Sistemas de IA
+                      <span className="font-medium">Materia:</span> Técnicas de Procesamiento Digital de Imágenes 
                     </p>
                     <p>
                       <span className="font-medium">Grupo:</span> 1
                     </p>
                     <p>
-                      <span className="font-medium">Proyecto:</span> Clasificación de flores con
-                      pipeline de 3 capas (MobileNet + CNN + KNN)
+                      <span className="font-medium">Proyecto:</span> Clasificación de flores (Margaritas y Dientes de León)
                     </p>
                   </div>
                 </div>
@@ -369,7 +368,7 @@ function App() {
                     Integrantes del Equipo
                   </h4>
                   <div className="grid grid-cols-1 gap-1 text-xs text-slate-600">
-                    {['Sergio Pascuzzo', 'Lautaro Nuñez', "Nadia T. D'Angelo Batih", 'Martina Fernandez', 'Nhauel Serra'].map(
+                    {['Sergio Pascuzzo', 'Lautaro Núñez', "Nadia T. D'Angelo Batih", 'Martina Fernandez Versari'].map(
                       (name) => (
                         <div key={name} className="flex items-center gap-2">
                           <div className="w-1.5 h-1.5 bg-emerald-500 rounded-full" />
