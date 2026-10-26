@@ -134,7 +134,7 @@ function App() {
                 />
               </div>
               <div>
-                <h1 className="text-xl font-bold text-slate-800">FloraIA</h1>
+                <h1 className="text-xl font-bold text-slate-800">FloraAI</h1>
                 <p className="text-xs text-slate-500">Reconocimiento Inteligente de Flores</p>
               </div>
             </motion.div>
@@ -378,7 +378,7 @@ function App() {
             </div>
 
             <p className="text-xs text-slate-500 mt-3">
-              © 2025 FloraIA — Pipeline MobileNet + CNN + KNN para identificación robusta de flores
+              © 2025 FloraAI — Pipeline MobileNet + CNN + KNN para identificación robusta de flores
             </p>
           </div>
         </div>
