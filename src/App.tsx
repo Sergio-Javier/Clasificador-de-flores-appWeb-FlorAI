@@ -1,7 +1,6 @@
 import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  Flower2,
   Upload,
   Camera,
   History,
@@ -108,7 +107,7 @@ function App() {
   ];
 
   const statusLabel = STATUS_LABELS[validatorState.status] ?? 'Listo';
-  const isModelLoading = validatorState.status === 'loading';
+  //const isModelLoading = validatorState.status === 'loading';
   const isModelReady = validatorState.modelsLoaded;
   const hasError = !!validatorState.error;
 
@@ -129,7 +128,7 @@ function App() {
             >
               <div className="relative">
                 <img
-                  src="/logo.png"
+                  src="/APP_logo.png"
                   alt="FloraIA logo"
                   className="h-8 w-8 object-contain"
                 />
@@ -314,11 +313,10 @@ function App() {
           <div className="text-center space-y-3">
             <div className="flex items-center justify-center gap-2 mb-4">
               <div className="relative">
-                <Flower2 className="h-5 w-5 text-emerald-600" />
-                <motion.div
-                  className="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 bg-amber-400 rounded-full"
-                  animate={{ scale: [1, 1.2, 1] }}
-                  transition={{ duration: 2, repeat: Infinity }}
+                <img
+                  src="/APP_logo.png"
+                  alt="FloraIA logo"
+                  className="h-8 w-8 object-contain"
                 />
               </div>
               <h3 className="text-base font-semibold text-slate-800">Acerca del Proyecto</h3>
