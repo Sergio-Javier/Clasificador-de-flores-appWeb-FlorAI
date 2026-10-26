@@ -130,7 +130,7 @@ function App() {
                 <img
                   src="/APP_logo.png"
                   alt="FloraIA logo"
-                  className="h-8 w-8 object-contain"
+                  className="h-16 w-16 object-contain"
                 />
               </div>
               <div>
@@ -316,7 +316,7 @@ function App() {
                 <img
                   src="/APP_logo.png"
                   alt="FloraIA logo"
-                  className="h-8 w-8 object-contain"
+                  className="h-12 w-12 object-contain"
                 />
               </div>
               <h3 className="text-base font-semibold text-slate-800">Acerca del Proyecto</h3>
