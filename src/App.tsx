@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Flower2,
@@ -7,7 +7,6 @@ import {
   History,
   Zap,
   CircleAlert as AlertCircle,
-  CircleCheck as CheckCircle2,
   ShieldCheck,
   Layers,
 } from 'lucide-react';
@@ -116,7 +115,7 @@ function App() {
   const processingLabel = STATUS_LABELS[validatorState.status] ?? 'Procesando...';
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-emerald-50/50 to-slate-100">
+    <div className="min-h-screen" style={{ backgroundColor: '#c4b6ee' }}>
       <canvas ref={canvasRef} style={{ display: 'none' }} />
 
       {/* Header */}
@@ -129,11 +128,10 @@ function App() {
               className="flex items-center gap-3"
             >
               <div className="relative">
-                <Flower2 className="h-8 w-8 text-emerald-600" />
-                <motion.div
-                  className="absolute -top-1 -right-1 w-3 h-3 bg-amber-400 rounded-full"
-                  animate={{ scale: [1, 1.2, 1] }}
-                  transition={{ duration: 2, repeat: Infinity }}
+                <img
+                  src="/logo.png"
+                  alt="FloraIA logo"
+                  className="h-8 w-8 object-contain"
                 />
               </div>
               <div>
